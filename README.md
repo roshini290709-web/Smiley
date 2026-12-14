@@ -34,7 +34,7 @@ Validate the HTML and CSS code and execute the web application in Localhost.
         </style>
     </head>
     <body>
-        <h1>Anli Jovita C(26008892)</h1>
+        <h1>Roshini M (26010166)</h1>
         <canvas id="graph" width="600" height="600"></canvas>
         <script>
             var c=document.getElementById('graph');
